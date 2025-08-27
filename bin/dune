@@ -1,0 +1,4 @@
+(executable
+ (public_name fsperf)
+ (name main)
+ (libraries fsperf cmdliner mtime mtime.clock.os unix))

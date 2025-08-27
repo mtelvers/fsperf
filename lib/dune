@@ -1,0 +1,5 @@
+(library
+ (name fsperf)
+ (libraries cmdliner mtime mtime.clock.os unix)
+ (flags
+  (:standard -w -67)))
