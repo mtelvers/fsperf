@@ -15,7 +15,6 @@ depends: [
   "dune" {>= "3.19"}
   "cmdliner"
   "mtime"
-  "unix"
   "odoc" {with-doc}
 ]
 build: [

@@ -23,8 +23,7 @@
   ocaml 
   dune 
   cmdliner
-  mtime
-  unix)
+  mtime)
  (tags
   ("filesystem" "performance" "benchmarking" "testing")))
 
